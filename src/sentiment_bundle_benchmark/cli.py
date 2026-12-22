@@ -19,7 +19,7 @@ typical run:
   sbb prepare                       build the fixed splits into data/processed
   sbb run --methods tfidf-logreg    run one method on every dataset (results/runs/...)
   sbb run                           run everything that has no result yet
-  sbb report --readme README.md     rebuild tables and charts
+  sbb report --readme docs/results.md  rebuild tables and charts
 """
 
 
@@ -54,7 +54,7 @@ def build_parser() -> argparse.ArgumentParser:
 
     rep = sub.add_parser("report", help="write results/leaderboard.md and the charts")
     rep.add_argument("--images", type=Path, default=Path("docs/images"), help="chart folder (default: docs/images)")
-    rep.add_argument("--readme", type=Path, help="also refresh the results block of this README")
+    rep.add_argument("--readme", type=Path, help="also refresh the results block of this Markdown file, e.g. docs/results.md")
     rep.add_argument("--no-charts", action="store_true", help="tables only")
 
     sub.add_parser("list", help="show the datasets and methods in the config")
