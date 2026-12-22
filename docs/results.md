@@ -195,7 +195,7 @@ What made GURA's own numbers misleading, for the record:
 - The stop-word list removed *not*, *no*, *never* and *nothing*, so "not good" and "good" looked the same.
 - The 2023 tokenizer kept only the 100 most frequent words.
 - Half of the IMDB training set was generated word salad, and the MyAnimeList labels were misaligned
-  with their text (see below). GURA's 68.5% on MyAnimeList is below the 83% you get by always answering
+  with their text (see [Notes on the data](datasets-and-methods.md#notes-on-the-data)). GURA's 68.5% on MyAnimeList is below the 83% you get by always answering
   "positive" on its own validation set.
 
 ## Should the fine-tuned models go on the Hugging Face Hub?
